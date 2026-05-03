@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Obsidian workspace (personal config, not wiki content)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/hotkeys.json
+.obsidian/core-plugins.json
+.obsidian/community-plugins.json
+.obsidian/app.json
+.obsidian/appearance.json
+
+# Temp files
+*.tmp
+*.bak
